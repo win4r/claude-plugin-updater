@@ -1,5 +1,3 @@
-# [🚀观看我的哔哩哔哩视频](https://space.bilibili.com/3493277319825652)
-
 # Claude Plugin Updater
 
 Auto-update [compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) and [gstack](https://github.com/garrytan/gstack) on a schedule via cron.
